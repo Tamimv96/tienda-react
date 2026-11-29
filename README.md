@@ -143,6 +143,13 @@ Las imágenes se almacenan en la carpeta portadas del emulador mediante la funci
 
 ## 9. Despliegue y repositorios
 
-Aplicación web en Netlify: pendiente de publicación.
+La aplicación web fue desplegada en Netlify mediante la vinculación del repositorio de GitHub. Se configuró el comando de compilación npm run build y la carpeta dist como directorio de publicación.
+## Enlaces
 
-Repositorio de la aplicación Android: pendiente de publicación.
+Repositorio tienda-react: https://github.com/Tamimv96/tienda-react.git 
+
+Repositorio tienda-android: https://github.com/Tamimv96/tienda-android.git
+
+En el archivo libreria-release.apk se puede revisar la firma.
+
+Netlify: https://tienda-book-react.netlify.app/
